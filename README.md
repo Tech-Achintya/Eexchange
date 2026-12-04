@@ -45,6 +45,8 @@ GitHub Actions · GitHub Pages
 
 ## Architecture
 
+[![Eexchange backend architecture flowchart](docs/eexchange-backend-architecture.png)](docs/eexchange-backend-architecture.png)
+
 A **modular monolith**: one deployable, but internally split along business capabilities so any module can
 be extracted into its own service later without rewriting callers.
 
